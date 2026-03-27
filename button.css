@@ -1,0 +1,13 @@
+.btn-orange{
+	background-color: #C97B63;
+	color: white;
+	padding:15px 20px;
+	border-radius: 5px;
+	font-weight: bold ;
+}
+
+.btn-orange:hover {
+	background-color: #A65E4B; 
+	color: white;
+	text-decoration: underline;
+}
